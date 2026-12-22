@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:LearningSwift}",
+            "name": "Debug LearningSwift",
+            "target": "LearningSwift",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug LearningSwift"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:LearningSwift}",
+            "name": "Release LearningSwift",
+            "target": "LearningSwift",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release LearningSwift"
+        }
+    ]
+}
